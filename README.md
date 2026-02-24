@@ -1,2 +1,1 @@
-# nginx-to-serve-a-static-website
-nginx
+# Static-Site
